@@ -1,0 +1,12 @@
+services:
+  jok:
+    build: .
+    image: jok
+    ports:
+      - "9999:9999"
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true

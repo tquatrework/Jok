@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- Encodage UTF-8 pour gérer correctement les accents et caractères spéciaux -->
+  <meta charset="UTF-8">
+
+  <!--
+    Adaptation de l’affichage aux écrans mobiles.
+    user-scalable=no évite le zoom tactile pendant le jeu, ce qui améliore le contrôle sur mobile.
+  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+
+  <!-- Titre affiché dans l’onglet du navigateur -->
+  <title>Sky Jump Panda</title>
+
+  <!-- Feuille de style externe du jeu -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!--
+    Conteneur principal du jeu.
+    Il permet de centrer ou adapter le canvas via le CSS.
+  -->
+  <div id="wrapper">
+    <!--
+      Canvas HTML5 utilisé pour dessiner tout le jeu :
+      - le décor
+      - les plateformes
+      - le panda
+      - les bonus
+      - les obstacles
+      - l’interface
+      Largeur logique : 400 px
+      Hauteur logique : 600 px
+    -->
+    <canvas id="gameCanvas" width="400" height="600"></canvas>
+  </div>
+
+  <!-- Script principal contenant toute la logique du jeu -->
+  <script src="game.js"></script>
+</body>
+</html>
